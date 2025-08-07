@@ -1,0 +1,8 @@
+{
+  "name": "pkga",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "2.1.4"
+  }
+}
